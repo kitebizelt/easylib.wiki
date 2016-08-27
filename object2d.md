@@ -10,7 +10,7 @@ sets the coordinates (x,y) of the object
 ### setXY(float x,float y)
 same as above
 ### addCollisionBox()
-adds a collision box that refuses to move if it hits another object with collision box while moving towards another box
+adds a collision box that refuses to move if it hits the another object with collision box while moving towards the another box
 ### addMass(float m)
 sets a mass on the object.<br/>
 default is 0 (zero)
